@@ -19,7 +19,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-6B6760?style=flat-square&labelColor=1A1A1A" alt="MIT license"/></a>
 </p>
 
-We are **Priyanshu Sharan** ([@priyanshusharan-cmd](https://github.com/priyanshusharan-cmd)) and **Arsh** ([@arsh1255](https://github.com/arsh1255)). This repository holds everything we built for the NLP track of **DATA SPRINT 2.0**, run by Anveshan at NIE, Karnataka, from 23 to 25 November 2026. We finished **2nd**.
+We are **Priyanshu Sharan** ([@priyanshusharan-cmd](https://github.com/priyanshusharan-cmd)) and **Abdul Khadar D Jamadar, "Arsh"** ([@arsh1255](https://github.com/arsh1255)). This repository holds everything we built for the NLP track of **DATA SPRINT 2.0**, run by Anveshan at NIE, Karnataka, from 23 to 25 November 2026. We finished **2nd**.
 
 It contains the code, every submission we made, the notebook judges used to rebuild our final model, and the offline demo we presented.
 
@@ -47,8 +47,8 @@ It contains the code, every submission we made, the notebook judges used to rebu
       <sub>@priyanshusharan-cmd</sub>
     </td>
     <td align="center" width="200">
-      <a href="https://github.com/arsh1255"><img src="https://github.com/arsh1255.png?size=200" width="96" alt=""/><br/><b>Arsh</b></a><br/>
-      <sub>@arsh1255</sub>
+      <a href="https://github.com/arsh1255"><img src="https://github.com/arsh1255.png?size=200" width="96" alt=""/><br/><b>Abdul Khadar D Jamadar</b></a><br/>
+      <sub>Arsh · @arsh1255</sub>
     </td>
   </tr>
 </table>
@@ -219,7 +219,7 @@ The demo runs the exact v007 pipeline offline on a laptop CPU, with a Gradio fro
 | `tools/` | vocabulary trimming, fold-0 gate, notebook builders |
 | `submissions/` | every submission file, its tuning metadata and the registry |
 | `docs/` | [`JOURNEY`](docs/JOURNEY.md) (every experiment), [`WRITEUP`](docs/WRITEUP.md) (two pages), [`DEFENSE`](docs/DEFENSE.md) (demo script + Q&A), [`IMPROVEMENTS`](docs/IMPROVEMENTS.md), [`DAPT_PILOT`](docs/DAPT_PILOT.md), [`HANDOFF`](docs/HANDOFF.md), [`PLAN`](docs/PLAN.md) |
-| `assets/` | the README graphics and the 2nd-place certificate |
+| `assets/` | the README graphics and both 2nd-place certificates |
 
 ## Rules we kept to
 
