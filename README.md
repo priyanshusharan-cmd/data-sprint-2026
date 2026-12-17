@@ -25,11 +25,20 @@ It contains the code, every submission we made, the notebook judges used to rebu
 
 ## The certificate
 
-<p align="center">
-  <img src="assets/certificate-2nd-place.png" width="820" alt="Certificate of Achievement presented to Priyanshu Sharan for securing 2nd Place in DATA SPRINT 2.0, organised by Anveshan, 23 to 25 November 2026"/>
-  <br/>
-  <sub>Certificate of Achievement, 2nd Place, DATA SPRINT 2.0 · <a href="assets/certificate-2nd-place.pdf">PDF</a> · verifiable through the QR code on the certificate</sub>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/certificate-2nd-place.png" width="100%" alt="Certificate of Achievement presented to Priyanshu Sharan for securing 2nd Place in DATA SPRINT 2.0, organised by Anveshan, 23 to 25 November 2026"/>
+      <br/><sub><b>Priyanshu Sharan</b> · <a href="assets/certificate-2nd-place.pdf">PDF</a></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/certificate-2nd-place-arsh.png" width="100%" alt="Certificate of Achievement presented to Abdul Khadar D Jamadar for securing 2nd Place in DATA SPRINT 2.0, organised by Anveshan, 23 to 25 November 2026"/>
+      <br/><sub><b>Abdul Khadar D Jamadar (Arsh)</b> · <a href="assets/certificate-2nd-place-arsh.pdf">PDF</a></sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>Certificates of Achievement, 2nd Place, DATA SPRINT 2.0 · verifiable through the QR code on each certificate</sub></p>
 
 <table align="center">
   <tr>
