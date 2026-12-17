@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Train and test are written in different scripts</title>
+  <desc id="d">Train: 61% Devanagari, 33% Roman, 6% mixed. Test: 33% Devanagari, 64% Roman, 3% mixed. A model fit on Devanagari only scores 0.06 macro-F1 on Roman rows; with romanized copies it scores 0.89.</desc>
+  <style>
+    .serif{font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+    .ink{fill:#1A1A1A}.mut{fill:#6B6760}.acc{fill:#C8401A}.wht{fill:#FFFDF8}
+    .seg{transform-box:fill-box;transform-origin:left center;animation:grow .8s cubic-bezier(.3,.7,.2,1) backwards}
+    @keyframes grow{from{transform:scaleX(0)}}
+    .fade{animation:fade .6s ease-out backwards}
+    @keyframes fade{from{opacity:0}}
+    .s1{animation-delay:.2s}.s2{animation-delay:.7s}.s3{animation-delay:1.1s}
+    .s4{animation-delay:1.4s}.s5{animation-delay:1.9s}.s6{animation-delay:2.3s}
+    .n1{animation-delay:2.6s}.n2{animation-delay:3.1s}.n3{animation-delay:3.5s}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+
+  <rect x=".5" y=".5" width="1199" height="299" rx="14" fill="#F6F3EC" stroke="#DDD6C8"/>
+  <text x="56" y="56" class="mono mut" font-size="13" letter-spacing="2.2">WHERE THE DIFFICULTY CAME FROM</text>
+
+  <!-- train -->
+  <text x="56" y="120" class="serif ink" font-size="24">train</text>
+  <text x="56" y="142" class="mono mut" font-size="12">16,936 queries</text>
+  <rect class="seg s1" x="210" y="96" width="341.6" height="48" fill="#1A1A1A"/>
+  <rect class="seg s2" x="551.6" y="96" width="184.8" height="48" fill="#C8401A"/>
+  <rect class="seg s3" x="736.4" y="96" width="33.6" height="48" fill="#CFC7B6"/>
+  <text x="226" y="126" class="sans wht fade s2" font-size="15">Devanagari 61%</text>
+  <text x="567" y="126" class="sans wht fade s3" font-size="15">Roman 33%</text>
+
+  <!-- test -->
+  <text x="56" y="200" class="serif ink" font-size="24">test</text>
+  <text x="56" y="222" class="mono mut" font-size="12">4,912 queries</text>
+  <rect class="seg s4" x="210" y="176" width="184.8" height="48" fill="#1A1A1A"/>
+  <rect class="seg s5" x="394.8" y="176" width="358.4" height="48" fill="#C8401A"/>
+  <rect class="seg s6" x="753.2" y="176" width="16.8" height="48" fill="#CFC7B6"/>
+  <text x="226" y="206" class="sans wht fade s5" font-size="15">Devanagari 33%</text>
+  <text x="410" y="206" class="sans wht fade s6" font-size="15">Roman 64%</text>
+
+  <!-- legend -->
+  <g class="mono mut" font-size="12">
+    <rect x="210" y="252" width="10" height="10" fill="#1A1A1A"/><text x="226" y="261">Devanagari</text>
+    <rect x="318" y="252" width="10" height="10" fill="#C8401A"/><text x="334" y="261">Roman</text>
+    <rect x="398" y="252" width="10" height="10" fill="#CFC7B6"/><text x="414" y="261">mixed</text>
+  </g>
+
+  <!-- right: consequence -->
+  <line x1="820" y1="84" x2="820" y2="240" stroke="#DDD6C8"/>
+  <text x="852" y="104" class="sans mut" font-size="14">Macro-F1 on genuine Roman-script rows</text>
+  <text x="852" y="168" class="mono ink fade n1" font-size="48">0.06</text>
+  <text x="980" y="164" class="sans mut fade n2" font-size="28">→</text>
+  <text x="1024" y="168" class="mono acc fade n2" font-size="48">0.89</text>
+  <text x="852" y="200" class="sans mut fade n1" font-size="13">fit on Devanagari only</text>
+  <text x="1024" y="200" class="sans mut fade n2" font-size="13">+ romanized copies</text>
+  <text x="852" y="236" class="sans ink fade n3" font-size="14">So every model here trains on rule-based,</text>
+  <text x="852" y="256" class="sans ink fade n3" font-size="14">test-style augmented text.</text>
+</svg>
