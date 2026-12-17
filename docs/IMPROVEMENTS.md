@@ -72,6 +72,7 @@ Checked and not worth it: group voting over filler variants (v007 already answer
 ## 24 Nov evening: what the public scores taught us, and candidate NEW-A
 
 > Registered afterwards as **v011 = NEW-A**, **v012 = NEW-G**, **v013 = NEW-T** (`submissions/registry.csv`).
+
 Public results of every change so far, ordered by the TF-IDF share of the blend:
 
 | upload | TF-IDF weight | public | vs v007 |
