@@ -39,7 +39,7 @@ def main():
     tr = pd.read_csv(ROOT / "data/train.csv"); te = pd.read_csv(ROOT / "data/test.csv")
     y = tr.target.values; tl = testlike_mask(len(y))
     r7 = json.loads((ROOT / "submissions/v007_final-hingfull+tfidf.json").read_text())
-    rG = json.loads((ROOT / "submissions/cand_G_geo-hing+tfidf.json").read_text())
+    rG = json.loads((ROOT / "submissions/v012_geo-hing+tfidf.json").read_text())
     b7, bG = np.array(r7["bias"]), np.array(rG["bias"])
 
     def f0(run):

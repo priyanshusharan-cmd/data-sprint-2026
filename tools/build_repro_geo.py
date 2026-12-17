@@ -6,7 +6,7 @@ log-probabilities) instead of an arithmetic mean, with the class-55 rule re-tune
 It starts from Arsh's verified v007 notebook builder (tools/build_repro_notebook.py, which rebuilt v007 100% on a
 Kaggle T4) and only swaps the frozen rule, the blend line, the titles and the reference file.
 
-    python tools/build_repro_geo.py --rule submissions/cand_G_geo-hing+tfidf.json --csv submissions/cand_G_geo-hing+tfidf.csv
+    python tools/build_repro_geo.py --rule submissions/v012_geo-hing+tfidf.json --csv submissions/v012_geo-hing+tfidf.csv
 """
 import argparse
 import base64

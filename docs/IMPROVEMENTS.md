@@ -70,6 +70,8 @@ Checked and not worth it: group voting over filler variants (v007 already answer
 17 test rows differ), more folds (the submitted model is the full-data one either way).
 
 ## 24 Nov evening: what the public scores taught us, and candidate NEW-A
+
+> Registered afterwards as **v011 = NEW-A**, **v012 = NEW-G**, **v013 = NEW-T** (`submissions/registry.csv`).
 Public results of every change so far, ordered by the TF-IDF share of the blend:
 
 | upload | TF-IDF weight | public | vs v007 |
@@ -86,13 +88,13 @@ Public results of every change so far, ordered by the TF-IDF share of the blend:
 * The test's predicted class mix tracks train (corr 0.99): no prior-shift trick is available.
 * Neighbour vote on v007 or NEW-A: slightly worse on fold 0 (dropped).
 
-**NEW-A** (`submissions/cand_A_2hing+tfidf-half.csv`): 0.25 v007 HingRoBERTa + 0.25 DAPT HingRoBERTa + 0.5 TF-IDF,
+**NEW-A** (`submissions/v011_2hing+tfidf-half.csv`): 0.25 v007 HingRoBERTa + 0.25 DAPT HingRoBERTa + 0.5 TF-IDF,
 v007's frozen rule, the two trimmed encoders of v010 (299,498,920 params). Fold-0 rows: 0.9095 (v007 0.9089),
 practice exam 0.9041 (v007 0.9000); 150 test answers differ from v007 (140 from v009, 127 from v010).
 Reproducible notebook: `kaggle/reproduce_candA.ipynb` (`tools/build_repro_v008.py --second dapt`).
 Upload decision: if NEW-A's public beats v009 (0.86359), it replaces v009 as the second final pick; v007 stays the first.
 
-**NEW-G** (`submissions/cand_G_geo-hing+tfidf.csv`): v007's exact two models (full HingRoBERTa + TF-IDF, 287,378,288
+**NEW-G** (`submissions/v012_geo-hing+tfidf.csv`): v007's exact two models (full HingRoBERTa + TF-IDF, 287,378,288
 params) combined by a geometric mean (average of log-probabilities) instead of an arithmetic mean; rule re-tuned on
 5-fold OOF with the assemble procedure (tau 0). 5-fold OOF 0.9185 (v007 0.9169), practice exam 0.9229 (v007 0.9191);
 practice exam better in 4/5 folds, all-rows better in 2/5; bootstrap P(better on practice exam) 0.93; 165 test answers
